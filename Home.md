@@ -1,7 +1,7 @@
 # Capstone Design Home Page
 
 ## Index
-[[Idea List]]
+[[Potential Topic List]]
 
 [[Real World Implications]]
 
