@@ -11,8 +11,14 @@ Since the penetration testing segment of the project will take place after the n
 
 I will need to do a lot of research on the implementation of IPv6 in a security context in comparison to IPv4. In what ways is IPv6 more or less secure than IPv4 and what measures need to be taken to make it as secure as possible?
 
-## Topic
+## Hardening Benchmark Automation
 ### Topic Definition
+I want to create a script that automates the process of applying security benchmarks to a number of systems on a network.
 ### Interest
+I think this topic will give me valuable experience in scripting, OS's that I might not otherwise user in my undergrad, and the benchmarks themselves
 ### Topic Description
-definition, an overview of why you are interested in pursuing this topic and a short description of what you think this topic will entail.
+Selecting OS's and/or applications to automate benchmarks for will be a very important first step in this project. I need to make sure that the scope of this project will have enough complexity to be challenging, but be realistic to achieve over the course of the project. I will research these Benchmarks using resources such as https://www.cisecurity.org/
+
+I will need to create a virtual network containing all of the OS's and applications that I plan to include in the project. Virtualization is not only convenient for having access to multiple operating systems on a single computer, but also for its ability to create a save state that I think will be crucial in testing the individual scripts.
+
+I will use Ansible to automate the process of benchmarking each unique target on the network.
