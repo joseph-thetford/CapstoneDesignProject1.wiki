@@ -28,7 +28,7 @@ I want the user to be able to customize the automation with this interface
 * Drop down menus
 * Master script must write its own Ansible inventory file
 
-### Review Programming Languages
+### Review Languages
 **HTML/CSS**
 * In major need of review
 
