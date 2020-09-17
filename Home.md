@@ -10,3 +10,5 @@
 [[Build Documentation]]
 
 [[Topic Decomposition]]
+
+[[Research Resources]]
