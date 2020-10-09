@@ -7,8 +7,6 @@
 
 [[Progress Log]]
 
-[[Build Documentation]]
-
 [[Topic Decomposition]]
 
 [[Research Resources]]
