@@ -34,7 +34,7 @@ I want to get the script in working condition before I start on the extensive CS
 
 ## Week 2 (10/4-10/11)
 
-### Creating Bash Script to Automate CIS Auditing Given a CSV File (In-Progress)
+### Creating Bash Script to Automate CIS Auditing Given a CSV File (Complete)
 [Milestone](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/4)
 
 Managed to fix the bug that was preventing the proper evaluation of commands imported from the CSV file.
@@ -47,5 +47,6 @@ I found the solution to my script's bug and researched some new techniques that 
 ### Create CSV File for CentOS 8 CIS Benchmark Auditing (In-Progress)
 [Milestone](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/5)
 
-I started inputting values into a Google doc CSV file for CIS benchmark auditing. I managed to input around 50 lines representing benchmarks from the first section that I know can be automated. However, there are many that cannot be automated. This is because the desired security controls for these benchmarks vary on a case-by-case basis. The big question for these benchmarks is: How should they be included?
+I started inputting values into a Google doc CSV file for CIS benchmark auditing. I managed to input around 40 lines representing benchmarks from the first section that I know can be automated. However, there are many that cannot be automated. This is because the desired security controls for these benchmarks vary on a case-by-case basis. The big question for these benchmarks is: How should they be included?
 
+Next steps include: More data entry, testing CSV file with script.
