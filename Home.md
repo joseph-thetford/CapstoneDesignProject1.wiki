@@ -5,7 +5,7 @@
 
 [[Real World Implications]]
 
-[[Weekly Log]]
+[[Progress Log]]
 
 [[Build Documentation]]
 
