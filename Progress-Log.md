@@ -53,3 +53,12 @@ Next steps include: More data entry
 
 ### More
 Testing the new CSV file against the script yielded many errors. Whether this is an issue with the CSV values or the script remains to be seen but from looking at the output of the script, I think the issue may lie primarily in the CSV file.
+
+## Week 3 (10/11-10/18)
+
+### Create CSV File for CentOS 8 CIS Benchmark Auditing (Complete) and Creating Bash Script to Automate CIS Auditing Given a CSV File (Altered)
+I could not get the CSV values holding the commands to properly import to the Bash script. A lot of time was lost trying to make that work. However, all my work on the CSV file wasn't in vain. By copying the entirety of the CSV file's contents into a new Bash script, I was able to get almost all of the values to act appropriately when the script executed with only a couple hours of modification to the script. This will result in less files that have to be delivered when remote deployment comes into play.
+
+
+
+
