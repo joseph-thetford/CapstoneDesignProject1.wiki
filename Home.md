@@ -1,9 +1,12 @@
 # Capstone Design Home Page
 
-## Index
+## 
 [[Potential Topic List]]
 
-[[Real World Implications]]
+## Project 1
+The automation of implementing CIS security benchmarks on a CentOS 8 system via a bash script.
+
+[Project Page](https://github.com/joseph-thetford/CapstoneDesignProject1/projects/1)
 
 [[Progress Log]]
 
