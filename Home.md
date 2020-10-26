@@ -31,4 +31,6 @@ This must be completed and ready to demonstrate by the week of November 11, 2020
 
 [[Topic Decomposition]]
 
+[[Concerns and Implications 1: Legal]]
+
 [[Research Resources]]
