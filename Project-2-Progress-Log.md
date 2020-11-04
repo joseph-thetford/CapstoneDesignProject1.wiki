@@ -40,3 +40,6 @@ I now need to find a way to drop into a root shell. I do not know the root passw
 
 ### Modify the Audit Script to Create a File from its Resulting Output
 I modified the the script into what I believe will output results to a file. However, I am currently unable to test it because it requires sudo privileges.
+
+### Objectives not Started Yet
+**Expand the Auditing Script**
