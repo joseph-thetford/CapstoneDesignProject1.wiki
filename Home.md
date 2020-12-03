@@ -35,6 +35,8 @@ This must be completed and ready to demonstrate by the week of November 11, 2020
 
 [[Problem and Purpose]]
 
+[[Background and History]]
+
 [[Concerns and Implications]]
 
 [[Research Resources]]
