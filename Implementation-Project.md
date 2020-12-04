@@ -1,0 +1,48 @@
+# Description
+The product of this implementation project will be a web user interface that will use the input of the user to deploy and execute scripts to varying systems on a network via Ansible. The results will be returned and displayed to the user. 
+
+1. Review Python
+2. Review HTLM/CSS
+3. Set up Flask environment
+4. Create object class module for Host Groups
+
+# Sprint 1
+## Tasks
+* [Review Python](): Review what I learned in the Advanced Python course I took two years ago
+* [Review HTLM/CSS](): Review the HTML/CSS work that I did four years ago
+* [Set up Flask environment](): Set up the initial Flask environment that I will use for this project on my CentOS 8 VM
+* [Create class module for Host Groups](): Write the class module HostGroup whose attributes will be used to write Ansible inventory and playbook
+## Reports
+* [[Sprint 1 Kickoff Meeting]]
+* [[Sprint 1 Week 1]]
+* [[Sprint 1 Week 2]]
+* [[Sprint 1 Week 3]]
+* Demonstration
+* [[Sprint 1 Reflection]]
+# Sprint 2
+## Tasks
+## Reports
+* [[Sprint 2 Kickoff Meeting]]
+* [[Sprint 2 Week 1]]
+* [[Sprint 2 Week 2]]
+* [[Sprint 2 Week 3]]
+* Demonstration
+* [[Sprint 2 Reflection]]
+# Sprint 3
+## Tasks
+## Reports
+* [[Sprint 3 Kickoff Meeting]]
+* [[Sprint 3 Week 1]]
+* [[Sprint 3 Week 2]]
+* [[Sprint 3 Week 3]]
+* Demonstration
+* [[Sprint 3 Reflection]]
+# Sprint 4
+## Tasks
+## Reports
+* [[Sprint 4 Kickoff Meeting]]
+* [[Sprint 4 Week 1]]
+* [[Sprint 4 Week 2]]
+* [[Sprint 4 Week 3]]
+* Demonstration
+* [[Sprint 4 Reflection]]
