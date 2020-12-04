@@ -1,10 +1,7 @@
 # Description
 The product of this implementation project will be a web user interface that will use the input of the user to deploy and execute scripts to varying systems on a network via Ansible. The results will be returned and displayed to the user. 
 
-1. Review Python
-2. Review HTLM/CSS
-3. Set up Flask environment
-4. Create object class module for Host Groups
+[Project]()
 
 # Sprint 1
 ## Tasks
@@ -21,6 +18,9 @@ The product of this implementation project will be a web user interface that wil
 * [[Sprint 1 Reflection]]
 # Sprint 2
 ## Tasks
+* [Create a UI that allows the user to enter custom Host Groups]()
+* [Implement script uploads in the web app] ()
+* [Allow for assigning one script to a Host Group] ()
 ## Reports
 * [[Sprint 2 Kickoff Meeting]]
 * [[Sprint 2 Week 1]]
@@ -29,6 +29,9 @@ The product of this implementation project will be a web user interface that wil
 * Demonstration
 * [[Sprint 2 Reflection]]
 # Sprint 3
+* [Implement Error Handling]()
+* [Configure HTML and CSS for desired visual presentation]()
+* [Allow for executing ansible from the UI]()
 ## Tasks
 ## Reports
 * [[Sprint 3 Kickoff Meeting]]
