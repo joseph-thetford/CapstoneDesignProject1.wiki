@@ -5,10 +5,10 @@ The product of this implementation project will be a web user interface that wil
 
 # Sprint 1
 ## Tasks
-* [Review Python](): Review what I learned in the Advanced Python course I took two years ago
-* [Review HTLM/CSS](): Review the HTML/CSS work that I did four years ago
-* [Set up Flask environment](): Set up the initial Flask environment that will be used for this project on my CentOS 8 VM
-* [Create class module for Host Groups](): Write the class module HostGroup whose attributes will be used to write Ansible inventory and playbook
+* [Review Python]()
+* [Review HTLM/CSS]()
+* [Set up Flask environment]()
+* [Create class module for Host Groups]()
 ## Reports
 * [[Sprint 1 Kickoff Meeting]]
 * [[Sprint 1 Week 1]]
