@@ -1,0 +1,1 @@
+This project has no dependencies. All software being used is open source. All required hardware is in my possession and under warranty.
