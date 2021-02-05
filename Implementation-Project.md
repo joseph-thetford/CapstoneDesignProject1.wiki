@@ -6,37 +6,42 @@ The product of this implementation project will be a web user interface that wil
 [[Implementation Dependencies]]
 
 # Sprint 1
+The goal for the end of this sprint is to have all of the OS virtual environments ready for testing scripts on.
 ## Tasks
-* [Review Python](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
-* [Review HTLM/CSS](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
-* [Set up Flask environment](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
-* [Create class module for Host Groups](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/16)
+* [Research and Select More OS's to Create Scripts For](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
+* [Install Ubuntu 20.04 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
+* [Install Mac OS Catalina and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
 ## Reports
-* [[Sprint 1 Kickoff Meeting]]
+* [[Sprint 1 Meetings]]
 * [[Sprint 1 Week 1]]
 * [[Sprint 1 Week 2]]
 * [[Sprint 1 Week 3]]
 * Demonstration
 * [[Sprint 1 Reflection]]
+
+# UNDER RECONSTRUCTION
+
 # Sprint 2
+The goal of this sprint is to have a complete Mac OS Catalina auditing script.
 ## Tasks
 * [Create a UI that allows the user to enter custom Host Groups](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/23)
 * [Implement script uploads in the web app](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/24)
 * [Allow for assigning one script to a Host Group](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/25)
 ## Reports
-* [[Sprint 2 Kickoff Meeting]]
+* [[Sprint 2 Meetings]]
 * [[Sprint 2 Week 1]]
 * [[Sprint 2 Week 2]]
 * [[Sprint 2 Week 3]]
 * Demonstration
 * [[Sprint 2 Reflection]]
 # Sprint 3
+The goal of the end of this sprint is to have a complete Ubuntu 20.04 auditing script.
 ## Tasks
 * [Implement Error Handling](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/32)
 * [Configure HTML and CSS for desired visual presentation](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/34)
 * [Allow for executing ansible playbook from the UI](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/35)
 ## Reports
-* [[Sprint 3 Kickoff Meeting]]
+* [[Sprint 3 Meetings]]
 * [[Sprint 3 Week 1]]
 * [[Sprint 3 Week 2]]
 * [[Sprint 3 Week 3]]
