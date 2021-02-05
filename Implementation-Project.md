@@ -1,5 +1,5 @@
 # Description
-The product of this implementation project will be a web user interface that will use the input of the user to deploy and execute scripts to varying systems on a network via Ansible. The results will be returned and displayed to the user. 
+The product of this implementation project will be a complete set of auditing scripts for various OS's that can be remotely delivered, executed and reported on from one central system.
 
 [Project Page](https://github.com/joseph-thetford/CapstoneDesignProject1/projects/4)
 
