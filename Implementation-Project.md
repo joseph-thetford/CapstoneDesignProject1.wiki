@@ -6,7 +6,7 @@ The product of this implementation project will be a web user interface that wil
 [[Implementation Dependencies]]
 
 # Sprint 1
-The goal for the end of this sprint is to have all of the OS virtual environments ready for testing scripts on.
+The goal for the end of this sprint is to have a final set of OS virtual environments ready for testing scripts on.
 ## Tasks
 * [Research and Select More OS's to Create Scripts For](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
 * [Install Ubuntu 20.04 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
