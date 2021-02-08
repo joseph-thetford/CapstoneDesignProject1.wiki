@@ -1,4 +1,4 @@
-# Week 1
+# Week 2
 ## A change in direction
 After much consideration, I decided to rescope my project. I will now be creating more auditing scripts for more Operating Systems. I don't think that writing a script for a Microsoft system is feasible. There are over 1000 checks for a single OS that use a UI Path, a technology that I'm not familiar with. I will stick to unix-based OS's for this project. I have selected two more for the coming sprints: Mac OS Catalina and Ubuntu Linux 20.04. Along with CentOS 8, I think these will diversify my selection of Unix-based operating systems enough that hopefully there won't be too much overlap in security check commands.
 
