@@ -2,6 +2,8 @@
 ## A change in direction
 After much consideration, I decided to rescope my project. I will now be creating more auditing scripts for more Operating Systems. I don't think that writing a script for a Microsoft system is feasible. There are over 1000 checks for a single OS that use a UI Path, a technology that I'm not familiar with. I will stick to unix-based OS's for this project. I have selected two more for the coming sprints: Mac OS Catalina and Ubuntu Linux 20.04. Along with CentOS 8, I think these will diversify my selection of Unix-based operating systems enough that hopefully there won't be too much overlap in security check commands.
 
+## Firewalls
 I also want to find a good Firewall OS or other network device that I can write a script for. Devin suggested VyOS and I think that'd be a great idea but I've been having trouble finding a good benchmark/STIG for it. CIS has benchmarks for Cisco, Palo Alto, Check Point, and Juniper devices.
 
+## The Coming Week
 Next week I will begin setting up the OS's that I have selected on VMWare and continue searching for a good network device.
