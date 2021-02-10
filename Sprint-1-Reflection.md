@@ -10,4 +10,4 @@ Next week I will begin setting up the OS's that I have selected on VMWare and co
 
 # Week 3
 ## Mac OS Trouble
-I'm having trouble with 
+I'm having trouble with getting a working Mac OS VM
