@@ -13,9 +13,6 @@ The goal for the end of this sprint is to have a final set of OS virtual environ
 * [Install Mac OS Catalina and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
 ## Reports
 * [[Sprint 1 Meetings]]
-* [[Sprint 1 Week 1]]
-* [[Sprint 1 Week 2]]
-* [[Sprint 1 Week 3]]
 * Demonstration
 * [[Sprint 1 Reflection]]
 
