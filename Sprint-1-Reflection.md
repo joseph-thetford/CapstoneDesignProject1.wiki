@@ -10,4 +10,13 @@ Next week I will begin setting up the OS's that I have selected on VMWare and co
 
 # Week 3
 ## Mac OS Trouble
-I'm having trouble with getting a working Mac OS VM
+I'm having trouble with getting a working Mac OS VM. Additionally, I found that Apple would not approve of a MacOS Virtual Machine on my system. I have two alternative routes I can take from this development.
+
+### Route 1: AWS
+I can try to figure out how I can work with MacOS over Amazon Web Services. I would have to figure out A. What that would cost, and B. How I would integrate that infrastructure into the current scope of the project involving VMs on my local system?
+
+### Route 2: Change to FreeBSD or Open BSD
+Integrating the FreeBSD or OpenBSD OS would be a much more simple process and would be a fairly close relative of MacOS. However, finding an up-to-date security benchmark for either of these OS's may be a challenge. The most recent benchmark for FreeBSD from CIS was from 2003.
+
+## Ubuntu
+I created an Ubuntu 20.04 VM
