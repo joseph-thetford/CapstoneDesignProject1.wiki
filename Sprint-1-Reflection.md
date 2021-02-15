@@ -25,4 +25,4 @@ Integrating the FreeBSD or OpenBSD OS would be a much more simple process and wo
 ## Ubuntu 
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
 
-I created an Ubuntu 20.04 VM and configured the VM as an Ansible node. Next step is updating the audit.yml and inventory.txt files to include the new Ubuntu host. 
+I created an Ubuntu 20.04 VM and configured the VM as an Ansible node.
