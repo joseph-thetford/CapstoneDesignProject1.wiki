@@ -12,7 +12,6 @@ The goal for the end of this sprint is to have a final set of OS virtual environ
 * [Install Ubuntu 20.04 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
 * [Install Mac OS Catalina and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
 ## Reports
-* [[Sprint 1 Meetings]]
 * Demonstration
 * [[Sprint 1 Reflection]]
 
