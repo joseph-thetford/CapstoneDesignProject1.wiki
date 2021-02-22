@@ -23,12 +23,13 @@ I can try to figure out how I can work with MacOS over Amazon Web Services. I wo
 Integrating the FreeBSD or OpenBSD OS would be a much more simple process and would be a fairly close relative of MacOS. However, finding an up-to-date security benchmark for either of these OS's may be a challenge. The most recent benchmark for FreeBSD from CIS was from 2003.
 
 ## Ubuntu 
-(https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
+(https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
 
 I created an Ubuntu 20.04 VM and configured the VM as an Ansible node.
 
 # Week 4
-## Change in Direction
+## Research and Select OS's to Create Scripts For 
+(https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
 I decided to change my operating systems for the project to these three:
 * Ubuntu Linux 20.04
 * Red Hat Enterprise Linux 8.3
