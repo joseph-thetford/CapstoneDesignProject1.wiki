@@ -30,6 +30,7 @@ I created an Ubuntu 20.04 VM and configured the VM as an Ansible node.
 # Week 4
 ## Research and Select OS's to Create Scripts For 
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
+
 I decided to change my operating systems for the project to these three:
 * Ubuntu Linux 20.04
 * Red Hat Enterprise Linux 8.3
