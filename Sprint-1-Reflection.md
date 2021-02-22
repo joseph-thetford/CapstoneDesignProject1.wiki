@@ -26,3 +26,26 @@ Integrating the FreeBSD or OpenBSD OS would be a much more simple process and wo
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
 
 I created an Ubuntu 20.04 VM and configured the VM as an Ansible node.
+
+# Week 4
+## Change in Direction
+I decided to change my operating systems for the project to these three:
+* Ubuntu Linux 20.04
+* Red Hat Enterprise Linux 8.3
+* SUSE Linux 15 SP2
+
+These three distributions are solid representations of their respective branches of the Linux family tree. There may be time for more OS's, but these three will give me a starting point for writing the scripts.
+
+## Install RHEL 8.3 and configure for Ansible
+(https://github.com/joseph-thetford/CapstoneDesignProject1/issues/16)
+
+Had no issues accomplishing this
+
+## Install SUSE Linux 15 SP2 and Configure for Ansible
+(https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
+
+Had no issues accomplishing this
+
+## Next week
+
+Next week I will focus on documentation for the setup, creating the demo of the ready systems, and reconstructing my implementation landing page and Kanban board for the rest of the sprints.
