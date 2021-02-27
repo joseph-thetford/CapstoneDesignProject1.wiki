@@ -41,12 +41,12 @@ These three distributions are solid representations of their respective branches
 ## Install RHEL 8.3 and configure for Ansible
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/16)
 
-I had to register the OS with a Redhat account. Otherwise, installation was simple.
+I had to register the OS with a Redhat account. Otherwise, installation and configuration were straightforward.
 
 ## Install SUSE Linux 15 SP2 and Configure for Ansible
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
 
-I had to specify the services and role that I wanted to install in the machine. Misconfigured on the first attempt. Other than that, installation went smoothly
+I had to specify the services and role that I wanted to install in the machine. Misconfigured on the first attempt. Other than that, installation and configuration went smoothly.
 
 ## Next week
 
