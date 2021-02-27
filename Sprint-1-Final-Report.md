@@ -19,3 +19,6 @@ This was completed with little issue. See [Build Documentation](https://github.c
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
 
 This was completed with little issue. See [Build Documentation](https://github.com/joseph-thetford/CapstoneDesignProject1/wiki/Sprint-1-Build-Documentation) for more information.
+
+# Next Sprint
+In sprint 2 I will focus on creating the Ubuntu 20.04 auditing script. There are three weeks in the sprint and 6 sections of the benchmark to script. Completing two sections per week will allow for the completion of the script within the sprint.
