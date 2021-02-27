@@ -22,7 +22,7 @@ I can try to figure out how I can work with MacOS over Amazon Web Services. I wo
 ### Route 2: Change to FreeBSD or Open BSD
 Integrating the FreeBSD or OpenBSD OS would be a much more simple process and would be a fairly close relative of MacOS. However, finding an up-to-date security benchmark for either of these OS's may be a challenge. The most recent benchmark for FreeBSD from CIS was from 2003.
 
-## Ubuntu 
+## Install Ubuntu 20.04 and configure for Ansible
 (https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
 
 I created an Ubuntu 20.04 VM and configured the VM as an Ansible node.
