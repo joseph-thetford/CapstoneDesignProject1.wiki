@@ -12,7 +12,9 @@ The goal for the end of this sprint is to have a final set of OS virtual environ
 ## Tasks
 * [Research and Select More OS's to Create Scripts For](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/15)
 * [Install Ubuntu 20.04 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/13)
-* [Install Mac OS Catalina and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
+* [Install RHEL 8.3 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/16)
+* [Install SUSE Linux 15 SP2 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
+
 ## Reports
 * Demonstration
 * [[Sprint 1 Reflection]]
