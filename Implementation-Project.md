@@ -26,38 +26,32 @@ The goal for the end of this sprint is to have a final set of OS virtual environ
 # Sprint 2
 The goal of this sprint is to have a complete Mac OS Catalina auditing script.
 ## Tasks
-* [Create a UI that allows the user to enter custom Host Groups](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/23)
-* [Implement script uploads in the web app](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/24)
-* [Allow for assigning one script to a Host Group](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/25)
+* [Script Ubuntu 20.04 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/23)
+* [Script Ubuntu 20.04 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/24)
+* [Script Ubuntu 20.04 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/25)
 ## Reports
-* [[Sprint 2 Meetings]]
-* [[Sprint 2 Week 1]]
-* [[Sprint 2 Week 2]]
-* [[Sprint 2 Week 3]]
 * Demonstration
 * [[Sprint 2 Reflection]]
+* [[Sprint 2 Build Documentation]]
+* [[Sprint 2 Final Report]]
 # Sprint 3
 The goal of the end of this sprint is to have a complete Ubuntu 20.04 auditing script.
 ## Tasks
-* [Implement Error Handling](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/32)
-* [Configure HTML and CSS for desired visual presentation](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/34)
-* [Allow for executing ansible playbook from the UI](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/35)
+* [Script RHEL 8 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/32)
+* [Script RHEL 8 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/34)
+* [Script RHEL 8 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/35)
 ## Reports
-* [[Sprint 3 Meetings]]
-* [[Sprint 3 Week 1]]
-* [[Sprint 3 Week 2]]
-* [[Sprint 3 Week 3]]
 * Demonstration
 * [[Sprint 3 Reflection]]
+* [[Sprint 3 Build Documentation]]
+* [[Sprint 3 Final Report]]
 # Sprint 4
 ## Tasks
-* [Allow for the UI to display the results in an organized format](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
-* [Allow for the download of results](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
-* [Make any final changes to the tool](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/45)
+* [Script SUSE 15 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
+* [Script SUSE 15 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
+* [Script SUSE 15 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/45)
 ## Reports
-* [[Sprint 4 Kickoff Meeting]]
-* [[Sprint 4 Week 1]]
-* [[Sprint 4 Week 2]]
-* [[Sprint 4 Week 3]]
 * Demonstration
 * [[Sprint 4 Reflection]]
+* [[Sprint 4 Build Documentation]]
+* [[Sprint 4 Final Report]]
