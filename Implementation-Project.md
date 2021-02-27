@@ -21,10 +21,8 @@ The goal for the end of this sprint is to have a final set of OS virtual environ
 * [[Sprint 1 Build Documentation]]
 * [[Sprint 1 Final Report]]
 
-# UNDER RECONSTRUCTION
-
 # Sprint 2
-The goal of this sprint is to have a complete Mac OS Catalina auditing script.
+The goal of this sprint is to have a complete and functional Ubuntu 20.04 auditing script.
 ## Tasks
 * [Script Ubuntu 20.04 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/23)
 * [Script Ubuntu 20.04 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/24)
@@ -35,7 +33,7 @@ The goal of this sprint is to have a complete Mac OS Catalina auditing script.
 * [[Sprint 2 Build Documentation]]
 * [[Sprint 2 Final Report]]
 # Sprint 3
-The goal of the end of this sprint is to have a complete Ubuntu 20.04 auditing script.
+The goal of the end of this sprint is to have a complete and functional RHEL 8 auditing script.
 ## Tasks
 * [Script RHEL 8 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/32)
 * [Script RHEL 8 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/34)
@@ -46,6 +44,7 @@ The goal of the end of this sprint is to have a complete Ubuntu 20.04 auditing s
 * [[Sprint 3 Build Documentation]]
 * [[Sprint 3 Final Report]]
 # Sprint 4
+The goal of the end of this sprint is to have a complete and functional SUSE 15 auditing script.
 ## Tasks
 * [Script SUSE 15 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
 * [Script SUSE 15 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
