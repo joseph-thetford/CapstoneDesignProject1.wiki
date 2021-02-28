@@ -51,3 +51,10 @@ I had to specify the services and role that I wanted to install in the machine. 
 ## Next week
 
 Next week I will focus on documentation for the setup, creating the demo of the ready systems, and reconstructing my implementation landing page and Kanban board for the rest of the sprints.
+
+# Week 5 (End of Sprint)
+## Cleaning up
+I organized my Implementation [wiki landing page](https://github.com/joseph-thetford/CapstoneDesignProject1/wiki/Implementation-Project) and [project board](https://github.com/joseph-thetford/CapstoneDesignProject1/projects/4) for the remainder of the sprints in the project. I prepared my sprint 1 [demonstration](https://drive.google.com/file/d/1xOamBvadY8J8tdcyWK6M2mbHzEtAl-nb/view?usp=sharing) and [build documentation](https://github.com/joseph-thetford/CapstoneDesignProject1/wiki/Sprint-1-Build-Documentation).
+
+## Next Week/Sprint
+I'm going to start on the Ubuntu 20.04 script. My goal is to complete the first two sections of the CIS benchmark document next week.
