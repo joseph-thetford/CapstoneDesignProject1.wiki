@@ -1,12 +1,12 @@
 # Virtual Machines
 ## Deployer
 * **OS:** CentOS 8
-* **IP Address:**: 192.168.80.135
+* **IP Address:**: 192.168.45.128
 ### VM Settings:
 ![image](https://user-images.githubusercontent.com/54678845/109389369-36a63d00-78da-11eb-8e2f-a58d8f686a39.png)
 ## Target 1
 * **OS:** Ubuntu 20.04
-* **IP Address:** 192.168.80.141/24
+* **IP Address:** 192.168.45.131/24
 ### VM Settings:
 ![image](https://user-images.githubusercontent.com/54678845/109389292-fa72dc80-78d9-11eb-9a33-0a640080a686.png)
 ### Notes:
@@ -15,14 +15,14 @@
     * Activate with `sudo systemctl start sshd`
 ## Target 2
 * **OS:** Red Hat Enterprise Linux 8.3
-* **IP Address:** 192.168.80.142/24
+* **IP Address:** 192.168.45.142/24
 ### VM Settings:
 ![image](https://user-images.githubusercontent.com/54678845/109389244-c5668a00-78d9-11eb-802c-1e19fbc7e84d.png)
 ### Notes
 * In order to install anything on a RHEL system, the user must register the system with their Redhat account: `subscription-manager register --username [username] --password [password] --auto-attach`
 ## Target 3
 * **OS:** SUSE Linux Enterprise Server 15 SP2
-* **IP Address:** 192.168.80.147/24
+* **IP Address:** 192.168.45.147/24
 ### VM Settings:
 ![image](https://user-images.githubusercontent.com/54678845/109389211-889a9300-78d9-11eb-8199-bae6b5ad884a.png)
 ### Notes:
