@@ -29,7 +29,7 @@ The goal of this sprint is to have a complete and functional Ubuntu 20.04 auditi
 * [Script Ubuntu 20.04 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/25)
 
 Required for each check:
-* Write the check's title, command, and expected output into the script as arguments for the "check1" or "check2" function
+* Write the check's title, command, expected output, and remediation steps into the script as arguments for the "check1" or "check2" function
 * Verify that the command gives the expected output. May need to include a grep and/or awk subcommand.
 * If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
 ## Reports
