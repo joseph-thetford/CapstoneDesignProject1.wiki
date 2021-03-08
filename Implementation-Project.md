@@ -43,6 +43,11 @@ The goal of the end of this sprint is to have a complete and functional RHEL 8 a
 * [Script RHEL 8 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/32)
 * [Script RHEL 8 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/34)
 * [Script RHEL 8 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/35)
+
+Required for each check:
+* Write the check's title, command, expected output, and remediation steps into the script as arguments for the "check1" or "check2" function
+* Verify that the command gives the expected output. May need to include a grep and/or awk subcommand.
+* If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
 ## Reports
 * Demonstration
 * [[Sprint 3 Reflection]]
@@ -54,6 +59,11 @@ The goal of the end of this sprint is to have a complete and functional SUSE 15 
 * [Script SUSE 15 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
 * [Script SUSE 15 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
 * [Script SUSE 15 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/45)
+
+Required for each check:
+* Write the check's title, command, expected output, and remediation steps into the script as arguments for the "check1" or "check2" function
+* Verify that the command gives the expected output. May need to include a grep and/or awk subcommand.
+* If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
 ## Reports
 * Demonstration
 * [[Sprint 4 Reflection]]
