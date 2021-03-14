@@ -1,5 +1,4 @@
 # Week 6
-
 ## [Script Ubuntu 20.04 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/23)
 I had some issues with my host computer that required reinstalling Windows. I had to reinstall VMWare and make modifications to the VMs to make them usable again. After this, the SSH keypair that I had set up in the previous sprint was not working. I will have to figure that out but I focused on the scripting.
 
@@ -12,3 +11,27 @@ I managed to script the first two sections of the CIS benchmark for Ubuntu 20.04
 * 2.2.1.1-4: will require additional script arguments and if/then handling
 
 Next Week I will try to get the next two sections (three and four) of the benchmark scripted and go back to fix the mentioned issues. If the work continues to get backed up, I may have to rethink my project plans and potentially drop an OS (likely SUSE) in favor of a sprint dedicated to cleaning up the scripts and preparing a working demo.
+# Week 7
+## [Script Ubuntu 20.04 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/24)
+I was able to script the majority of the checks in Sections two and three of the benchmark but there were a good number that I was not able to. I will have to come back to them. Some of them may not even be able to be scripted. Further work is needed on the following checks:
+* 3.1.2 Needs external script
+* 3.3.1.5-8 needs IPv6 checks
+* 3.3.2.3.2 & 3.3.4.2 need valid output argument $2
+* 3.3.2.5-8 need IPv6 checks
+* 3.3.3.3.3.2 & 3.3.3.4.2 create check call with valid output argument $2
+* 3.3.4.3.2 & 3.3.4.4.2 create check call with valid output argument $2
+* 3.3.5.2.2 create check call with valid output argument $2
+* 3.3.6.2.2 create check call with valid output argument $2
+* 3.3.7.3.2 & 3.3.7.4.2 create check call with valid output argument $2
+* 3.3.8.2.2
+* 3.3.9.3.2, 3.3.9.4.2
+* 3.5.2 requires a new script
+* 3.5.2.3 Need proper output
+* 3.5.2.3.2 Need IPv6
+* 3.5.2.10
+* 3.5.3.1.1 Find way to parse output
+* 4.1.3-16 Find a way to parse outputs
+* 4.2.1.6 Find a way to parse outputs
+* 4.3. Manual check of files required
+
+I did not have time to go back to fix the issues from last week. It's looking likely that I will drop SUSE 15 support and use the last sprint to fix my scripts. Next week I will script the rest of the Ubuntu 20.04 benchmark sections (five and six).
