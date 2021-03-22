@@ -37,7 +37,7 @@ Required for each check:
 ## Reports
 * Demonstration
 * [[Sprint 2 Reflection]]
-* [[Sprint 2 Final Report]]
+* [Sprint 2 Final Report](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ae105209-abeb-4aba-b098-acf30021cbcc)
 # Sprint 3
 The goal of the end of this sprint is to have a complete and functional RHEL 8 auditing script.
 ## Tasks
