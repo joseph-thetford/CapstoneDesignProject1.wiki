@@ -35,7 +35,6 @@ Required for each check:
 ## Reports
 * Demonstration
 * [[Sprint 2 Reflection]]
-* [[Sprint 2 Build Documentation]]
 * [[Sprint 2 Final Report]]
 # Sprint 3
 The goal of the end of this sprint is to have a complete and functional RHEL 8 auditing script.
@@ -51,7 +50,6 @@ Required for each check:
 ## Reports
 * Demonstration
 * [[Sprint 3 Reflection]]
-* [[Sprint 3 Build Documentation]]
 * [[Sprint 3 Final Report]]
 # Sprint 4
 The goal of the end of this sprint is to have a complete and functional SUSE 15 auditing script.
@@ -67,5 +65,4 @@ Required for each check:
 ## Reports
 * Demonstration
 * [[Sprint 4 Reflection]]
-* [[Sprint 4 Build Documentation]]
 * [[Sprint 4 Final Report]]
