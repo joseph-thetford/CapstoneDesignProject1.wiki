@@ -35,3 +35,15 @@ I was able to script the majority of the checks in Sections two and three of the
 * 4.3. Manual check of files required
 
 I did not have time to go back to fix the issues from last week. It's looking likely that I will drop SUSE 15 support and use the last sprint to fix my scripts. Next week I will script the rest of the Ubuntu 20.04 benchmark sections (five and six).
+
+# Week 8
+## [Script Ubuntu 20.04 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/25)
+I was able to complete sections 5 and 6 of the benchmark with relatively few commands that I will need to come back to later for revision:
+* 5.2.17 Needs new function
+* 5.4.4 Needs new function
+* 5.4.5 Needs new function
+* 5.6 requires better parsing
+* 6.1.1 large process. I may need to omit this from the script.
+* 6.1.10-14 Partition searching
+
+I have decided to drop SUSE 15 for a sprint dedicated to coming back to these checks, cleaning up the format, and adding argument functionality for options such as system type (Sever/Workstation 1 and 2), IPv6, and firewall software.
