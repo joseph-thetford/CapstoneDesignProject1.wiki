@@ -46,4 +46,4 @@ I was able to complete sections 5 and 6 of the benchmark with relatively few com
 * 6.1.1 large process. I may need to omit this from the script.
 * 6.1.10-14 Partition searching
 
-I have decided to drop SUSE 15 for a sprint dedicated to coming back to these checks, cleaning up the format, and adding argument functionality for options such as system type (Sever/Workstation 1 and 2), IPv6, and firewall software.
+I have decided to drop SUSE 15 for a sprint dedicated to coming back to these checks, cleaning up the format, and adding argument functionality for options such as system type (Sever/Workstation 1 and 2), IPv6, and firewall software. Next week I will start the RHEL 8 script.
