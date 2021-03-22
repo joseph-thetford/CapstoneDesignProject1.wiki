@@ -24,7 +24,7 @@ The goal for the end of this sprint is to have a final set of OS virtual environ
 * [[Sprint 1 Final Report]]
 
 # Sprint 2
-The goal of this sprint is to have a complete and functional Ubuntu 20.04 auditing script.
+The goal of this sprint is to have a complete and functional Ubuntu 20.04 auditing script. Executing the script should not result in an error or a hung command.
 ## Tasks
 * [Script Ubuntu 20.04 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/23)
 * [Script Ubuntu 20.04 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/24)
