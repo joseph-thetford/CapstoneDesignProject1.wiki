@@ -11,4 +11,4 @@ I will have to come back to the following checks:
 * 1.8.2
 * 2.2.1 I need to figure out how to parse the output
 
-I'm surprised by how many formatting inconsistencies I'm finding in the benchmark document. I expected the CIS to be very stringent in their documentation.
+I'm surprised by how many formatting inconsistencies I'm finding in the benchmark document. I expected the CIS to be very stringent in their documentation. Next week I will script the next two benchmark sections (3 and 4).
