@@ -12,3 +12,23 @@ I will have to come back to the following checks:
 * 2.2.1 I need to figure out how to parse the output
 
 I'm surprised by how many formatting inconsistencies I'm finding in the benchmark document. I expected the CIS to be very stringent in their documentation. Next week I will script the next two benchmark sections (3 and 4).
+
+# Week 10
+## [Script RHEL 8 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/34)
+
+As with the Ubuntu benchmarks, the Redhat sections three and four have many variable audit outputs that are difficult to parse. I will have to revisit a good number of checks and probably remove some. Section 3, along with some commands fromprevious sections require a new function that returns a boolean value that is pushed as an argument into another function with other booleans.
+
+Checks to revisit:
+* 3.4.2.2 
+* 3.4.3.1
+* 3.4.3.3
+* 3.4.3.8 may need to be skipped due to how long it takes to execute
+* 3.6 no output
+* 4.1.1.3-4 no output
+* 4.1.2.3 multiple lines of output
+* 4.1.3-4.1.9 auditd not working properly on system
+* 4.2.1.4
+* 4.2.1.5 variable output
+* 4.3 no command, file review audit
+
+Next week I will script out sections 5 and 6 of the Redhat benchmark document.
