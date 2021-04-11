@@ -32,3 +32,14 @@ Checks to revisit:
 * 4.3 no command, file review audit
 
 Next week I will script out sections 5 and 6 of the Redhat benchmark document.
+
+# Week 11
+## [Script RHEL 8 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/35)
+
+Checks to revisit:
+* 5.2.2 Needs a new OR function
+* 5.2.5 Needs a new OR function
+* 5.3.2 Output parsing
+* 5.4 Output Parsing
+* 6.2.3 Needs new function
+* 
