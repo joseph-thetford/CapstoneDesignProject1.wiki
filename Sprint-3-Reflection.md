@@ -42,4 +42,5 @@ Checks to revisit:
 * 5.3.2 Output parsing
 * 5.4 Output Parsing
 * 6.2.3 Needs new function
-* 
+* 6.2.7-18 Needs new function
+* 6.2.20 Needs new function
