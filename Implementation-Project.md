@@ -54,7 +54,7 @@ Required for each check:
 * [[Sprint 3 Reflection]]
 * [[Sprint 3 Final Report]]
 # Sprint 4
-The goal of the end of this sprint is to have cleaned up scripts with organized output format, added functionality for alternate comparisons, and .
+The goal of the end of this sprint is to have cleaned up scripts with organized output format, added functionality for alternate comparisons, and a working final presentation and demo.
 ## Tasks
 * [Finish Ubuntu 20.04 Script](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
 * [Finish RHEL 8.3 Script](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
