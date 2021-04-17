@@ -54,16 +54,21 @@ Required for each check:
 * [[Sprint 3 Reflection]]
 * [[Sprint 3 Final Report]]
 # Sprint 4
-The goal of the end of this sprint is to have a complete and functional SUSE 15 auditing script.
+The goal of the end of this sprint is to have cleaned up scripts with organized output format, added functionality for alternate comparisons, and .
 ## Tasks
-* [Script SUSE 15 CIS Benchmark Sections 1 and 2](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
-* [Script SUSE 15 CIS Benchmark Sections 3 and 4](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
-* [Script SUSE 15 CIS Benchmark Sections 5 and 6](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/45)
+* [Finish Ubuntu 20.04 Script](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/43)
+* [Finish RHEL 8.3 Script](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/44)
+* [Reconfigure and Test Ansible Environment](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/45)
+* [Prepare and Practice Final Presentation and Demo](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/46)
 
-Required for each check:
-* Write the check's title, command, expected output, and remediation steps into the script as arguments for the "check1" or "check2" function
-* Verify that the command gives the expected output. May need to include a grep and/or awk subcommand.
-* If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
+Required to finish each script:
+* Double check each and every security check output for multiple lines, extra unwanted input,
+* New Functions for multiple input, less than, and greater than value comparisons
+* Add command line arguments and if/then functionality for:
+    * System types Workstation 1/2
+    * System types Server 1/2
+    * IPv6
+
 ## Reports
 * Demonstration
 * [[Sprint 4 Reflection]]
