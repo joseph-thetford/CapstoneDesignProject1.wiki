@@ -35,7 +35,6 @@ Required for each check:
 * Verify that the command gives the expected output. May need to include a grep and/or awk subcommand.
 * If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
 ## Reports
-* Demonstration
 * [[Sprint 2 Reflection]]
 * [Sprint 2 Final Report](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ae105209-abeb-4aba-b098-acf30021cbcc)
 # Sprint 3
@@ -50,7 +49,6 @@ Required for each check:
 * Verify that the command gives the expected output. May need to include a grep and/or awk subcommand.
 * If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
 ## Reports
-* Demonstration
 * [[Sprint 3 Reflection]]
 * [[Sprint 3 Final Report]]
 # Sprint 4
@@ -70,6 +68,5 @@ Required to finish each script:
     * IPv6
 
 ## Reports
-* Demonstration
 * [[Sprint 4 Reflection]]
 * [[Sprint 4 Final Report]]
