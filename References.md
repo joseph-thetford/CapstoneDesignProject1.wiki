@@ -9,4 +9,5 @@ GNU/Linux Distributions Timeline. https://upload.wikimedia.org/wikipedia/commons
 How to Install SUSE Linux Enterprise Server 15 SP2 (Desktop Mode) + Quick Look on VMware Workstation. www.youtube.com, https://www.youtube.com/watch?v=awWM3GoDMU8.
 
 Release Notes | SUSE Linux Enterprise Server 15 SP2. https://www.suse.com/releasenotes/x86_64/SUSE-SLES/15-SP2/?_ga=2.244664517.1760935968.1614437921-469761849.1613939571.
+
 Run Your First Command and Playbook — Ansible Documentation. https://docs.ansible.com/ansible/latest/network/getting_started/first_playbook.html.
