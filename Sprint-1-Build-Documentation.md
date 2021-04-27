@@ -40,7 +40,7 @@
     * Create user "deployer"
     * Give deployer passwordless sudo permissions: `sudo nano /etc/sudoers` and enter the following `deployer ALL=(ALL) NOPASSWD: ALL`
 * Create an ssh keypair on CentOS 8: `ssh-keygen -t rsa -C "Capstone"` keep the default id_rsa file name
-* Copy the public key to each of the three targets: `ssh-copy-id -i /home/deployer/.ssh.id_rsa.pub deployer@192.168.80.14[1, 2, 7]` (each address must be done in a separate command)
+* Copy the public key to each of the three targets: `ssh-copy-id -i /home/deployer/.ssh/id_rsa.pub deployer@192.168.80.[host]` (each address must be done in a separate command)
 * Set the private key to only require a password every five minutes:
     * `eval $(ssh-agent)`
     * `ssh-add -t 300`
