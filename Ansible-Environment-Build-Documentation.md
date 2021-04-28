@@ -43,7 +43,7 @@ On Ansible Control System:
 
 ![image](https://user-images.githubusercontent.com/54678845/99604120-cb8fc500-29d2-11eb-8d2d-e5f37293343b.png)
 
-3. Created a new directory called "files" within the roles directory and copied the auditing into it.
+3. Created a new directory called "files" within the roles directory and copied the auditing script into it.
 
 4. (from the /etc/ansible directory) Ran the ansible playbook: `sudo ansible-playbook -i inventory.txt roles/audit.yml -k`
 * Entering the deployer user password is necessary right now. I will get around that in the future.
