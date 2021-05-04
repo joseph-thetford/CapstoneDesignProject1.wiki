@@ -1,7 +1,7 @@
 [[Home]]
 * [Project Board](https://github.com/joseph-thetford/CapstoneDesignProject1/projects/4)
 * [[References]]
-* [[Documentation]]
+* [Documentation](https://github.com/joseph-thetford/CapstoneDesignProject1/wiki/Build-Documentation)
 * Reflections
     * [Sprint 1](https://github.com/joseph-thetford/CapstoneDesignProject1/wiki/Sprint-1-Reflection)
     * [Sprint 2](https://github.com/joseph-thetford/CapstoneDesignProject1/wiki/Sprint-2-Reflection)
