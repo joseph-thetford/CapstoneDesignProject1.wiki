@@ -47,7 +47,7 @@ Required for each check:
 * If time permits, include arguments for the script that will determine if the check is being conducted for a level one or two workstation or server and program if statements that ensure the proper checks are being conducted for the system type.
 ### Reports
 * [[Sprint 3 Reflection]]
-* [[Sprint 3 Final Report]]
+* [Sprint 3 Final Report](https://drive.google.com/file/d/1zeKGp18gwUjo-WX8rBx4cNOptt1IsKGa/view?usp=sharing)
 ## Sprint 4
 The goal of the end of this sprint was to have cleaned up scripts with organized output format, added functionality for alternate comparisons, and a working final presentation and demo.
 ### Tasks
@@ -66,4 +66,4 @@ Required to finish each script:
 
 ### Reports
 * [[Sprint 4 Reflection]]
-* [[Sprint 4 Final Report]]
+* [Sprint 4 Final Report](https://drive.google.com/file/d/1SbO1YiSwz_6iXO1G-6Xfoh-4O5Us2_si/view?usp=sharing)
