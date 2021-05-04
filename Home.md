@@ -1,8 +1,11 @@
+# Security Benchmark Auditing Automation
 Auditing a computer system against a list of security checks on a regular basis is an important step in protecting it against a potential threat. However, it is also a process that can be lengthy, depending on the number of systems under one's stewardship. This project is an exploration of the effectiveness of Ansible, Bash and The Center for Internet Security (CIS) Documentation in conjunction as an automated auditing solution.
 
 [Project Page](https://github.com/joseph-thetford/CapstoneDesignProject1/projects/4)
 
 [[References]]
+
+[[Build Documentation]]
 
 ## Sprint 1
 The goal for the this sprint was to have a final set of OS virtual environments ready for testing scripts on.
@@ -13,7 +16,6 @@ The goal for the this sprint was to have a final set of OS virtual environments 
 * [Install SUSE Linux 15 SP2 and Configure for Ansible](https://github.com/joseph-thetford/CapstoneDesignProject1/issues/14)
 
 ### Reports
-* Demonstration
 * [[Sprint 1 Reflection]]
 * [[Sprint 1 Build Documentation]]
 * [[Sprint 1 Final Report]]
