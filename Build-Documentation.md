@@ -39,16 +39,28 @@
 
 Create Ansible directory structure on the CentOS 8 VM:
 
-![image](https://user-images.githubusercontent.com/54678845/109390771-82a8b000-78e1-11eb-9024-b3a7be9b9f16.png)
+![image](https://user-images.githubusercontent.com/54678845/117174983-53f4fd00-ad9c-11eb-88b8-bf0574acb16a.png)
+
+There should be subdirectories under /etc/ansible/roles/results/ for each Ansible group (operating system). Each of these should hold subdirectories for each system that is a member of the Ansible group.
 
 inventory.txt should reflect the following:
 
-![image](https://user-images.githubusercontent.com/54678845/109391279-41fe6600-78e4-11eb-898e-f1f29cd3877a.png)
+![image](https://user-images.githubusercontent.com/54678845/117174568-d9c47880-ad9b-11eb-8804-1bcca4abf092.png)
 
-(Optional): Clone the target VMs for multiple hosts in each host group. Enter their IP addresses/Hostnames in the inventory file
+Additional Inventory Options
+* Clone the target VMs for multiple hosts in each host group. Enter the hosts in the inventory file
+* Set up a DNS server so that hostnames can be entered in the directory
 
-audit.yml should reflect the following:
+audit.yml in the /etc/ansible/roles directory should reflect the following:
 
-![image](https://user-images.githubusercontent.com/54678845/109391312-6ce8ba00-78e4-11eb-836c-6a72bcaa00fe.png)
+![image](https://user-images.githubusercontent.com/54678845/117173947-425f2580-ad9b-11eb-8511-876565ba6091.png)
 
+The scripted audit files are held in the /etc/ansible/roles/files/ directory.
 
+Because Ansible seems to have an issue transitioning from the Ubuntu play to the Redhat play, we need to create a simple bash script (mine is called "runPlay.bash") in the /etc/ansible/ directory that reflects the following:
+
+![image](https://user-images.githubusercontent.com/54678845/117174454-b994b980-ad9b-11eb-959c-38206feba866.png)
+
+This will run the Ansible plays separately so that they do not interfere with each other.
+
+Now we can execute runPlay.bash to run the Ansible plays: `bash runPlay.bash`
