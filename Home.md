@@ -2,7 +2,8 @@
 Auditing a computer system against a list of security checks on a regular basis is an important step in protecting it against a potential threat. However, it is also a process that can be lengthy, depending on the number of systems under one's stewardship. This project is an exploration of the effectiveness of Ansible, Bash and The Center for Internet Security (CIS) Documentation in conjunction as an automated auditing solution.
 
 [Source Code Page](https://github.com/joseph-thetford/AnsibleAudit/tree/master/ansible)
-* As the code for this project is based on the CIS benchmarks, these files are in a separate, private, git.
+* As the code for this project is based on the CIS benchmarks, these files are in a separate, private, git
+* If you would like permission to view it, email joseph.thetford@mymail.champlain.edu.
 
 [Project Board](https://github.com/joseph-thetford/CapstoneDesignProject1/projects/4)
 
