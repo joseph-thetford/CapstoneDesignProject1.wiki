@@ -64,3 +64,5 @@ Because Ansible seems to have an issue transitioning from the Ubuntu play to the
 This will run the Ansible plays separately so that they do not interfere with each other.
 
 Now we can execute runPlay.bash to run the Ansible plays: `bash runPlay.bash`
+
+Result files will be stored in their respective OS/system directories found under /etc/ansible/roles/results.
